@@ -1,4 +1,4 @@
 # ajayrana-demo
 My first Git Repository
 <br>
-Author - Ajay Rana
+Author - Ajay Rana (AR)
